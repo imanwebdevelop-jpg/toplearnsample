@@ -1,119 +1,98 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fa">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <link
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
     />
-    <link rel="stylesheet" href="src/css/style.css">
+    <link rel="stylesheet" href="src/css/style.css" />
     <title>top learn</title>
-</head>
-<body>
-     <header class="header">
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__container">
+        <a href="index.html" class="header__logo">
+          <img src="src/img/logo.svg" alt="TopLearn" width="80" />
+        </a>
 
-        <div class="header__container">
+        <nav class="navbar">
+          <ul class="navbar__list">
+            <li class="navbar__item">
+              <a href="#" class="navbar__link">آخرین دوره ها</a>
+            </li>
 
-            
-            <a href="index.html" class="header__logo">
-                <img src="src/img/logo.svg" alt="TopLearn" width="80">
-            </a>
+            <li class="navbar__item">
+              <a href="#" class="navbar__link">تخفیفات روزانه</a>
+            </li>
 
-           
-            <nav class="navbar">
-                <ul class="navbar__list">
-                    <li class="navbar__item">
-                        <a href="#" class="navbar__link">آخرین دوره ها</a>
-                    </li>
+            <li class="navbar__item">
+              <a href="#" class="navbar__link">بلاگ</a>
+            </li>
 
-                    <li class="navbar__item">
-                        <a href="#" class="navbar__link">تخفیفات روزانه</a>
-                    </li>
+            <li class="navbar__item">
+              <a href="#" class="navbar__link">فرصت های شغلی</a>
+            </li>
 
-                    <li class="navbar__item">
-                        <a href="#" class="navbar__link">بلاگ</a>
-                    </li>
+            <li class="navbar__item">
+              <a href="#" class="navbar__link">همکاری با تاپ لرن</a>
+            </li>
 
-                    <li class="navbar__item">
-                        <a href="#" class="navbar__link">فرصت های شغلی</a>
-                    </li>
+            <li class="navbar__item">
+              <a href="#" class="navbar__link">تماس با ما</a>
+            </li>
+          </ul>
+        </nav>
 
-                    <li class="navbar__item">
-                        <a href="#" class="navbar__link">همکاری با تاپ لرن</a>
-                    </li>
-
-                    <li class="navbar__item">
-                        <a href="#" class="navbar__link">تماس با ما</a>
-                    </li>
-                    
-                </ul>
-            </nav>
-
-       
-            <div class="auth">
-                <i class="fa fa-user-o" aria-hidden="true"></i>
-                <div>
-                    <a href="#" >ورود</a>
-                    <span>/</span>
-                    <a href="#">ثبت نام</a>
-                </div>
-            </div>
-
+        <div class="auth">
+          <i class="fa fa-user-o" aria-hidden="true"></i>
+          <div>
+            <a href="#">ورود</a>
+            <span>/</span>
+            <a href="#">ثبت نام</a>
+          </div>
         </div>
-
+      </div>
     </header>
 
-     <section class="hero">
+    <section class="hero">
+      <div class="hero__content">
+        <h1 class="hero__title">
+          خودآموزی، کسب تجربه و ورود به بازار کار تاپ لرن
+        </h1>
 
-                
-                <div class="hero__content">
+        <p class="hero__subtitle">با کمتریین هزینه خودت , حرفه یاد بگیر</p>
 
-                    <h1 class="hero__title">
-                        خودآموزی، کسب تجربه و ورود به بازار کار تاپ لرن
-                    </h1>
+        <form class="hero__search">
+          <div class="search-box">
+            <input type="search" placeholder="چی میخای یاد بگیری ؟" />
+            <button type="button">
+              <i class="fa fa-search" aria-hidden="true"></i>
+            </button>
+          </div>
+        </form>
+      </div>
 
-                    <p class="hero__subtitle">
-                        با کمتریین هزینه خودت , حرفه یاد بگیر
-                    </p>
+      <div class="hero__stats">
+        <div class="stat-card">
+          <img src="src/img/stat-img/stat-time1.svg" width="150"  alt="time" />
+          <h3>589,227</h3>
+          <p>دقیقه آموزش</p>
+        </div>
 
-                    
-                    <form class="hero__search">
-                        <div class="search-box">
-                            
-                                <input type="search" placeholder="چی میخای یاد بگیری ؟">
-                                <button type="button">
-                                    <i class="fa fa-search" aria-hidden="true"></i>
-                                </button>
-                           
-                        </div>
+        <div class="stat-card">
+          <img src="src/img/stat-img/stat-teacher.svg" width="150" alt="teacher" />
+          <h3>208</h3>
+          <p>مدرس مجرب</p>
+        </div>
 
-                    </form>
-
-                </div>
-
-
-                
-                <div class="hero__stats">
-
-                    <div class="stat-card">
-                        <h3>593658</h3>
-                        <p>نفر دانشجو</p>
-                    </div>
-
-                    <div class="stat-card">
-                        <h3>208</h3>
-                        <p>مدرس مجرب</p>
-                    </div>
-
-                    <div class="stat-card">
-                        <h3>589227</h3>
-                        <p>دقیقه آموزش</p>
-                    </div>
-
-                </div>
-
-            </section>
-
-</body>
+        <div class="stat-card">
+          <img src="src/img/stat-img/stat-student.svg" width="150" alt="student" />
+          <h3>593,658</h3>
+          <p>نفر دانشجو</p>
+        </div>
+      </div>
+    </section>
+  </body>
 </html>
