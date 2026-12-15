@@ -600,3 +600,9 @@ main {
     color: #13b8d5;
     font-size: 14px;
 }
+
+.suggested-courses{
+  width: 100%;
+  padding: 20px 0;
+
+}
