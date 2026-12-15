@@ -76,19 +76,27 @@
 
       <div class="hero__stats">
         <div class="stat-card">
-          <img src="src/img/stat-img/stat-time1.svg" width="150"  alt="time" />
+          <img src="src/img/stat-img/stat-time1.svg" width="150" alt="time" />
           <h3>589,227</h3>
           <p>دقیقه آموزش</p>
         </div>
 
         <div class="stat-card">
-          <img src="src/img/stat-img/stat-teacher.svg" width="150" alt="teacher" />
+          <img
+            src="src/img/stat-img/stat-teacher.svg"
+            width="150"
+            alt="teacher"
+          />
           <h3>208</h3>
           <p>مدرس مجرب</p>
         </div>
 
         <div class="stat-card">
-          <img src="src/img/stat-img/stat-student.svg" width="150" alt="student" />
+          <img
+            src="src/img/stat-img/stat-student.svg"
+            width="150"
+            alt="student"
+          />
           <h3>593,658</h3>
           <p>نفر دانشجو</p>
         </div>
@@ -96,95 +104,119 @@
     </section>
 
     <nav class="category-nav">
-
-    <div class="category-nav__container">
-
+      <div class="category-nav__container">
         <ul class="category-nav__list">
+          <li class="category-nav__item">
+            <a href="#" class="category-nav__link">
+              <span>برنامه نویسی و طراحی وب</span>
+              <i class="fa fa-angle-down" aria-hidden="true"></i>
+            </a>
+          </li>
 
-            <li class="category-nav__item">
-                <a href="#" class="category-nav__link">
-                    <span>برنامه نویسی و طراحی وب</span>
-                    <i class="fa fa-angle-down" aria-hidden="true"></i>
-                </a>
-            </li>
+          <li class="category-nav__item">
+            <a href="#" class="category-nav__link">
+              <span>آموزش برنامه نویسی به کودکان</span>
+            </a>
+          </li>
 
-            <li class="category-nav__item">
-                <a href="#" class="category-nav__link">
-                    <span>آموزش برنامه نویسی به کودکان</span>
-                </a>
-            </li>
+          <li class="category-nav__item">
+            <a href="#" class="category-nav__link">
+              <span>آموزش ورود به دنیای برنامه نویسی</span>
+            </a>
+          </li>
 
-            <li class="category-nav__item">
-                <a href="#" class="category-nav__link">
-                    <span>آموزش ورود به دنیای برنامه نویسی</span>
-                </a>
-            </li>
-
-            <li class="category-nav__item">
-                <a href="#" class="category-nav__link">
-                    <span>دوره های مخصوص ناشنوایان</span>
-                </a>
-            </li>
-
+          <li class="category-nav__item">
+            <a href="#" class="category-nav__link">
+              <span>دوره های مخصوص ناشنوایان</span>
+            </a>
+          </li>
         </ul>
 
         <a href="#" class="category-nav__special">
-            <img src="src/img/icons/goldVip.png"  alt="">
-           <span> مخصوص اعضای ویژه</span>
+          <img src="src/img/icons/goldVip.png" alt="" />
+          <span> مخصوص اعضای ویژه</span>
         </a>
+      </div>
+    </nav>
 
-    </div>
+    <main>
+      <section class="banner-slider">
+        <div class="banner-slider__container">
+          <div class="banner-slider__slide">
+            <img src="src/img/slider/slider.jpg" alt="بنر آموزشی" />
+          </div>
 
-</nav>
-
-<main>
-<section class="banner-slider">
-
-    <div class="banner-slider__container">
-
-       
-        <div class="banner-slider__slide">
-            <img src="src/img/slider/slider.jpg" alt="بنر آموزشی">
-        </div>
-
-     
-        <button class="banner-slider__arrow banner-slider__arrow--next">
+          <button class="banner-slider__arrow banner-slider__arrow--next">
             <i class="fa fa-angle-right" aria-hidden="true"></i>
-        </button>
+          </button>
 
-     
-        <button class="banner-slider__arrow banner-slider__arrow--prev">
+          <button class="banner-slider__arrow banner-slider__arrow--prev">
             <i class="fa fa-angle-left" aria-hidden="true"></i>
-        </button>
+          </button>
 
-   
-        <div class="banner-slider__pagination">
-            
+          <div class="banner-slider__pagination">
             <span class="banner-slider__dot banner-slider__dot--active"></span>
             <span class="banner-slider__dot"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="last-courses">
+        <div class="heding">
+          <h2 class="heding-2">آخرین دوره های تاپ لرن</h2>
+          <div class="view-more">
+            <a href="#">
+              <span> مشاهده همه دوره ها </span>
+              <i class="fa fa-arrow-left" aria-hidden="true"></i>
+            </a>
+          </div>
         </div>
 
-    </div>
+        <div class="courses__container">
+          <div class="courses__grid">
+            <!-- Course Card -->
+            <article class="course-card">
+              <div class="course-card__image">
+                <a href="#"
+                  ><img
+                    src="src/img/courses/landing.jpg"
+                    alt="آموزش برنامه نویسی"
+                    width="400"
+                  />
 
-</section>
+                  <i class="fa fa-ellipsis-v" aria-hidden="true"></i>
 
-<section class="last-courses">
-<div class="heding">
-  <h2 class="heding-2">آخرین دوره های تاپ لرن</h2>
-  <div class="view-more">
-    <a href="#">
-      <span> مشاهده همه دوره ها </span>
-      <i class="fa fa-arrow-left" aria-hidden="true"></i>
-    </a>
-  </div>
-</div>
+                  <span class="course-card__discount"> 20% </span>
+                </a>
+              </div>
 
+              <div class="course-card__body">
+                <a href="#">
+                  <h3 class="course-card__title">
+                    آموزش جامع برنامه نویسی با ASP.NET Core
+                  </h3>
+                </a>
+                <div class="course-card__instructor">
+                  <i class="fa fa-user-o" aria-hidden="true"></i>
+                  <a href="#"><span>ایمان مدائنی</span></a>
+                </div>
 
+                <div class="course-card__footer">
+                  <div class="course-card__duration">
+                    <i class="fa fa-clock-o" aria-hidden="true"></i>
+                    <span>11:18:00</span>
+                  </div>
 
-</section>
-
-
-</main>
-
+                  <div class="course-card__price">
+                    <span>1,950,000</span>
+                    <span>تومان</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
